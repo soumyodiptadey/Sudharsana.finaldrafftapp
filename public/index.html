@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0b1020">
+    <meta name="description" content="A local-first safety companion for trusted contacts, location sharing, and verified help resources.">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="logo.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+    <title>Sudarshana | Safety companion</title>
+</head>
+<body>
+    <main class="page-shell">
+        <header class="app-header">
+            <a class="brand-mark" href="index.html" aria-label="Sudarshana home">
+                <img src="logo.png" alt="">
+            </a>
+            <div class="brand-copy">
+                <p class="eyebrow">Personal safety companion</p>
+                <h1 class="title">Sudarshana</h1>
+            </div>
+            <span class="header-pill">Local first <span aria-hidden="true">·</span> Android + Web</span>
+        </header>
+
+        <div class="home-layout">
+            <section class="panel sos-panel" aria-labelledby="sos-heading">
+                <div class="sos-copy">
+                    <p class="eyebrow">Quick action</p>
+                    <h2 id="sos-heading">Reach your trusted circle.</h2>
+                    <p>Start an SOS flow with your saved contacts. Sudarshana can include your current location when it is available.</p>
+                </div>
+
+                <div class="sos-action">
+                    <button id="power-btn" class="sos-button" type="button" aria-label="Start an SOS alert" aria-describedby="instruction" aria-pressed="false">SOS</button>
+                    <p id="instruction" class="helper">Tap once to start. Tap again to stop the sound.</p>
+                </div>
+
+                <div id="status" class="status" role="status" aria-live="polite" aria-atomic="true"></div>
+                <p class="safety-note">This demo cannot confirm message delivery or contact emergency services. In an emergency in India, call <a href="tel:112">112</a>.</p>
+            </section>
+
+            <aside class="home-aside" aria-label="Setup and shortcuts">
+                <section id="install-card" class="panel install-card">
+                    <div>
+                        <p class="eyebrow">Keep it close</p>
+                        <h2>Add Sudarshana to your phone</h2>
+                        <p>Install the web app for quick access from your home screen.</p>
+                    </div>
+                    <button id="install-app" class="button secondary" type="button">Add app</button>
+                </section>
+
+                <section class="panel setup-card">
+                    <div class="card-heading">
+                        <span class="card-icon" aria-hidden="true">01</span>
+                        <div>
+                            <p class="eyebrow">Your safety circle</p>
+                            <h2>Trusted contacts</h2>
+                        </div>
+                    </div>
+                    <p id="contact-name-display" class="setup-value">Loading contacts…</p>
+                    <p class="small-copy">Add up to four people who can receive your SOS message.</p>
+                    <a class="text-link" href="location.html">Manage contacts <span aria-hidden="true">→</span></a>
+                </section>
+
+                <section class="panel shortcut-card">
+                    <div class="card-heading">
+                        <span class="card-icon" aria-hidden="true">02</span>
+                        <div>
+                            <p class="eyebrow">Useful now</p>
+                            <h2>Quick shortcuts</h2>
+                        </div>
+                    </div>
+                    <div class="shortcut-links">
+                        <a href="helpline.html">Emergency numbers <span aria-hidden="true">↗</span></a>
+                        <a href="location.html">Share my location <span aria-hidden="true">↗</span></a>
+                    </div>
+                </section>
+            </aside>
+        </div>
+
+        <section class="summary-section" aria-labelledby="summary-heading">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Your device only</p>
+                    <h2 id="summary-heading">Activity overview</h2>
+                </div>
+                <p class="small-copy">Saved locally on this device.</p>
+            </div>
+            <div class="grid stat-grid">
+                <article class="panel stat-card">
+                    <span class="stat-label">SOS alerts</span>
+                    <span id="alert-count" class="value">0</span>
+                    <p>Alert events recorded by this app.</p>
+                </article>
+                <article class="panel stat-card">
+                    <span class="stat-label">Last alert</span>
+                    <span id="last-alert" class="value value-small">No alerts yet</span>
+                    <p>Most recent saved alert time.</p>
+                </article>
+                <article class="panel stat-card stat-resource">
+                    <span class="stat-label">Support resources</span>
+                    <span class="value">India</span>
+                    <p>Emergency and support numbers for India.</p>
+                    <a class="text-link" href="helpline.html">View numbers <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <nav id="bottom-nav" class="bottom-nav" aria-label="Primary navigation"></nav>
+    <script src="app.js"></script>
+</body>
+</html>
