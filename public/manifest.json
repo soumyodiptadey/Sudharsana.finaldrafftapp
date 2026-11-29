@@ -1,0 +1,52 @@
+{
+  "name": "Sudarshana",
+  "short_name": "Sudarshana",
+  "description": "Women's safety app with SOS, live location sharing, helplines, and emergency contact support.",
+  "id": "./index.html",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b1020",
+  "theme_color": "#0b1020",
+  "prefer_related_applications": false,
+  "categories": ["safety", "utilities", "social"],
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Open SOS",
+      "short_name": "SOS",
+      "url": "./index.html",
+      "icons": [
+        {
+          "src": "logo.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Share Location",
+      "short_name": "Location",
+      "url": "./location.html",
+      "icons": [
+        {
+          "src": "logo.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
+  ]
+}

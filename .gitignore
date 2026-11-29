@@ -1,0 +1,28 @@
+# Android / Gradle
+.gradle/
+build/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+
+# VS Code
+.vscode/
+
+# Runtime data
+data/app-data.json
+data/app-data.json.tmp
+
+# Local development scratch files
+/work/
+
+# OS / temp
+Thumbs.db
+Desktop.ini
+*.log
+*.apk
+
+# Archive-only copies; source lives in public/ and Android reads it from there
+/sudarshana.final.net.zip
+/app.sudarshana.demo.video.jpeg
+/android/app/src/main/assets/www/

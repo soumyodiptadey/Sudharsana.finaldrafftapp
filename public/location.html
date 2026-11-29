@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0b1020">
+    <meta name="description" content="Manage trusted contacts and choose when to share your current location.">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <link rel="manifest" href="manifest.json">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-shell stack">
+        <header class="app-header">
+            <img src="logo.png" alt="Sudarshana logo">
+            <div>
+                <p class="eyebrow">Trusted circle</p>
+                <h1 class="title">Contacts &amp; location</h1>
+                <p class="subtitle">Choose who can receive an alert, and request your location only when you need it.</p>
+            </div>
+        </header>
+
+        <section class="panel stack">
+            <div class="button-row">
+                <button id="get-location-btn" class="button success" type="button">Get current location</button>
+                <button id="share-contact" class="button" type="button">Share via SMS</button>
+            </div>
+            <p class="small-copy">Latest stored location: <span id="location-stamp">Loading...</span></p>
+            <div id="location-status" class="status" role="status" aria-live="polite" aria-atomic="true"></div>
+            <p class="small-copy">Location and contact details are stored on this device or in the local demo server. Sharing opens SMS or uses the Android SMS permission.</p>
+        </section>
+
+        <section class="panel stack">
+            <div>
+                <h2 class="section-title">Emergency Contacts</h2>
+                <p class="small-copy">You can save up to 4 contacts here so the SOS button can reach them fast.</p>
+            </div>
+
+            <div id="contacts-list"></div>
+
+            <div class="form">
+                <label for="contact-name">Contact name
+                    <input id="contact-name" name="contact-name" autocomplete="name" maxlength="64" placeholder="For example, Alex">
+                </label>
+                <label for="contact-phone">Phone number
+                    <input id="contact-phone" name="contact-phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="+91 98765 43210">
+                </label>
+                <button id="save-contact" class="button full" type="button">Add Contact</button>
+            </div>
+        </section>
+    </main>
+
+    <nav id="bottom-nav" class="bottom-nav"></nav>
+    <script src="app.js"></script>
+</body>
+</html>
